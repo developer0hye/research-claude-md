@@ -64,4 +64,4 @@ Then keep it honest: when a rule and a deadline conflict, the rule is the cheape
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — use, adapt, and redistribute with attribution.
+[Apache License 2.0](./LICENSE).
